@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Management System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color:#333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .sidebar {
+      height: 100vh;
+      width: 220px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: #333;
+      padding-top: 20px;
+    }
+    .sidebar a {
+      display: block;
+      color: white;
+      padding: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .sidebar a:hover {
+      background-color: #8c9196;
+      border-radius: 4px;
+    }
+    
+    .content {
+      margin-left: 240px;
+      padding: 20px;
+    }
+    
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 10px;
+      border-radius: 4px;
+      display: inline-block;
+      width: 220px;
+      vertical-align: top;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+    .card a, .card input[type="submit"] {
+      display: inline-block;
+      margin: 6px;
+      padding: 6px 12px;
+      background:#514f4f;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+    }
+    .card a:hover, .card input[type="submit"]:hover {
+      background-color: #8c9196;
+    }
+    .card input[type="text"] {
+      width: 180px;
+      padding: 6px;
+      margin-top: 8px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 5px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📚Women's College Of Home Science and BCA</h1>
+ 
+
+</header>
+
+<div class="sidebar">
+  <a href="book.php">Books</a>
+  <a href="student.php">Student</a> 
+  <a href="staff.php">Staff</a>
+  <a href="transaction.php">Issue/Return</a> 
+  <a href="D1.php">BCA 1 Year</a>
+  <a href="D2.php">BCA 2 Year</a>
+  <a href="D3.php">BCA 3 Year</a>
+  <a href="hs.php">Home Science 1 Year</a>
+  <a href="hs1.php">Home Science 2 Year</a>
+  <a href="hs2.php">Home Science 3 Year</a>
+  <!-- <a href="reports.php">Reports</a> -->
+</div>
+
+<div class="content"> 
+  <h2><marquee direction="right">Welcome to the Library Dashboard!</marquee></h2>
+
+
+  <div class="card">
+    <p>Display Issue Entry</p>
+    <a href="display_entry1.php">Display</a>
+  </div>
+  
+
+  <div class="card">
+    <p>Add Books</p>
+    <a href="add_book1.php">Add</a>
+  </div>
+
+  <div class="card">
+    <p>Update Books</p>
+    <a href="update_book1.php">Update</a>
+  </div>
+
+  <div class="card">
+    <p>Search Books</p>
+    <form action="search_book1.php" method="post">
+      <input type="submit" value="Search">
+    </form>
+  </div>
+
+  <div class="card">
+    <p>Search Students</p>
+    <form action="search_student1.php" method="post">
+      <input type="submit" value="Search">
+    </form>
+  </div>
+  
+  <div class="card">
+    <p> Book Issues</p>
+    <a href="issue1.php">Issue</a>
+  </div>
+
+  <div class="card">
+    <p> Book Returns</p>
+    <a href="return1.php">Return</a>
+  </div>
+
+  <div class="card">
+    <p> Book Issue Details</p>
+    <a href="issued_details.php">Return</a>
+  </div>
+
+  <div class="card">
+    <p> Book Return Pending Details</p>
+    <a href="return_pending.php">Return</a>
+  </div>
+
+  <div class="card">
+    <p> Book Returns Details</p>
+    <a href="returned_details.php">Return</a>
+  </div>
+  
+
+
+  <div class="card">
+    <p>Delete Book</p>
+    <a href="delete_book1.php">Delete</a>
+  </div>
+
+  <div class="card">
+    <p>View All Books</p>
+    <a href="book.php">View</a>
+  </div>
+
+  <div class="card">
+    <p> Staff Details</p>
+    <a href="staff.php">Staff</a>
+  
+
+  </div>
+  
+
+
+  <!-- <div class="card">
+    <p>Fines</p>
+    <a href="fine.php"> Fine Reports</a>
+  </div>
+</div> -->
+</div>
+  <a href="javascript:history.back()">⬅ Back</a>
+<footer>
+  <p>2026 Library Management System</p>
+</footer>
+
+</body>
+</html>
